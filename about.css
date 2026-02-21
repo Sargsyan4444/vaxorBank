@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ABOUT PAGE */
+
+.about-hero {
+    background: #263965;
+    color: white;
+    padding: 48px 20px;
+    text-align: center;
+    margin-top: 55px;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    color: orangered;
+}
+
+.about-section {
+    padding: 80px 20px;
+}
+
+.about-flex {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    justify-content: space-between;
+}
+
+.about-flex.reverse {
+    flex-direction: row-reverse;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #263965;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #263965;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* BRAND COLORS */
+
+.brand-section {
+    background: #f5f5f5;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.brand-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.brand-card {
+    padding: 30px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.brand-card.orange {
+    background: orangered;
+    color: white;
+}
+
+.brand-card.gray {
+    background: #ccc;
+}
+
+.brand-card.white {
+    background: white;
+    border: 1px solid #263965;
+}
+
+/* Mission */
+
+.mission-section {
+    padding: 80px 20px;
+    background: #263965;
+}
+
+.mission-grid {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.mission-box, .vision-box {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.mission-box h2,
+.vision-box h2 {
+    color: orangered;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+    .about-flex {
+        flex-direction: column;
+    }
+
+    .mission-grid {
+        flex-direction: column;
+    }
+}
+
+
+
+/* =========================
+   ABOUT PAGE – RESPONSIVE
+========================= */
+
+.about {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* CONTAINER */
+.about__container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HERO */
+
+.about-hero {
+    background: #263965;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    color: orangered;
+    margin-bottom: 20px;
+}
+
+.about-hero p {
+    font-size: 20px;
+}
+
+/* SECTIONS */
+
+.about-section {
+    padding: 100px 0;
+}
+
+.about-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-flex.reverse {
+    flex-direction: row-reverse;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    color: #263965;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+/* BRAND SECTION */
+
+.brand-section {
+    background: #f5f7fa;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.brand-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.brand-card {
+    width: 280px;
+    padding: 40px 25px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+}
+
+.brand-card.orange {
+    background: orangered;
+    color: white;
+}
+
+.brand-card.gray {
+    background: #e0e0e0;
+}
+
+.brand-card.white {
+    background: white;
+    border: 1px solid #263965;
+}
+
+/* MISSION */
+
+.mission-section {
+    background: #263965;
+    padding: 100px 0;
+}
+
+.mission-grid {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.mission-box,
+.vision-box {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.mission-box h2,
+.vision-box h2 {
+    color: orangered;
+    margin-bottom: 15px;
+}
+
+/* =========================
+        TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+    .about-flex {
+        gap: 40px;
+    }
+
+    .about-hero h1 {
+        font-size: 38px;
+    }
+
+    .about-text h2 {
+        font-size: 26px;
+    }
+}
+
+/* =========================
+        MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        padding: 80px 15px;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-hero p {
+        font-size: 16px;
+    }
+
+    .about-flex {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .about-flex.reverse {
+        flex-direction: column;
+    }
+
+    .about-text {
+        order: 2;
+    }
+
+    .about-image {
+        order: 1;
+    }
+
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .brand-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .mission-grid {
+        flex-direction: column;
+    }
+
+    .mission-box,
+    .vision-box {
+        padding: 25px;
+    }
+}
+
+/* =========================
+        SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .about-hero h1 {
+        font-size: 24px;
+    }
+
+    .about-text h2 {
+        font-size: 22px;
+    }
+
+    .brand-card {
+        padding: 25px 20px;
+    }
+
+}

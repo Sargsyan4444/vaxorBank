@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaxor Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+    <div class="header__container">
+        <div class="logoPart">
+            <a href="index.html"><img class="logo" src="images/logo.png" alt="Vaxor Bank Logo"></a>
+        </div>
+        <nav>
+            <ul class="menu" id="menu">
+                <li class="menu_list close-menu" id="closeMenu">Փակել</li>
+                <li class="menu_list"><a href="index.html" class="menu_link">Գլխավոր էջ</a></li>
+                <li class="menu_list"><a href="about.html" class="menu_link">Մեր մասին</a></li>
+                <li class="menu_list"><a href="services.html" class="menu_link">Ծառայություններ</a></li>
+                <li class="menu_list"><a href="contact.html" class="menu_link">Կապ</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <main>
+        <section class="main">
+            <div class="main__container">
+                <div class="mainText">
+                    <h1>Արի օնլայն</h1>
+                    <h4>ՔՈ ԲԱՆԿԸ ՄԻՇՏ ՔԵԶ ՀԵՏ Է</h4>
+                    <p>VaxorMobile-ով կարող ես կատարել անհրաժեշտ բոլոր գործարքները 24/7 ռեժիմով՝ հաշվի կառավարում, դրամական փոխանցումներ, կոմունալ վճարումներ, վարկի ստացում կամ մարում, ավանդի ձևակերպում կամ համալրում և այլն: </p>
+                    <div>Եթե բանկի հաճախորդ ես, ակտիվացրու VaxorMobileը՝ առանց բանկ այցելելու։ Մենք հեռահար տարբերակով կնույնականացնենք քեզ և կտրամադրենք օնլայն համակարգի քո հասանելիությունը։
+    Իսկ եթե դեռ չունես հաշիվ VaxorBank-ում, հոգ չէ։ Դիմիր օնլայն, և մենք հեռահար տարբերակով կնույնականացնենք քեզ ու կբացենք քո հաշիվը՝ օնլայն կառավարման հնարավորությամբ։</div>
+                </div>
+                <img src="images/customer.png" alt="" class="mainImg">
+            </div>
+        </section>
+        <section class="secCards">
+            <div class="cards__container">
+                <img src="images/cardsPart/vaxorCard.png" alt="" class="cardImg">
+                <div class="cardInfo">
+                    <h3>Պատվիրիր օնլայն</h3>
+                    <h6>ԲԱՆԿԱՅԻՆ ՔԱՐՏԵՐ ՀԻՄԱ</h6>
+                    <p>Առավել արդյունավետ տնօրինիր անձնական ֆինանսական միջոցներդ VacorBank-ի վճարային քարտերի միջոցով։ Ձեռք բեր VacorBank-ի ArCa, MasterCard կամ Visa վճարային համակարգի քարտերից մեկը և կատարիր անկանխիկ վճարումներ ապրանքների և ծառայությունների դիմաց ինչպես Հայաստանում, այնպես էլ արտերկրում։ </p>
+                    <div class="cardIcons">
+                        <div class="cardIcon">
+                            <img src="images/cardsPart/Arca-logo.jpg" alt="">
+                        </div>
+                        <div class="cardIcon">
+                            <img src="images/cardsPart/Visa.jpg" alt="">
+                        </div>
+                        <div class="cardIcon">
+                            <img src="images/cardsPart/Mastercard-logo.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="currency">
+    <div class="currency__container">
+        <h3>Այսօրվա արժույթներ</h3>
+        <table class="currency__table">
+            <thead>
+                <tr>
+                    <th>Արժույթ</th>
+                    <th>Գնահատված արժեքը (AMD)</th>
+                </tr>
+            </thead>
+            <tbody id="currencyBody">
+                <!-- Այստեղ JS-ով կբեռնվի արժեքը -->
+            </tbody>
+        </table>
+    </div>
+        </section>
+        <section class="calculators">
+        <div class="calculators__container">
+            <h2>Օնլայն հաշվիչներ</h2>
+
+            <!-- Վարկի հաշվիչ -->
+            <div class="calculator loan-calculator">
+                <h3>Վարկի հաշվիչ</h3>
+                <div class="calc-field">
+                    <label>Գումար (AMD):</label>
+                    <input type="number" id="loanAmount" value="500000">
+                </div>
+                <div class="calc-field">
+                    <label>Տևողություն (ամիս):</label>
+                    <input type="number" id="loanMonths" value="12">
+                </div>
+                <div class="calc-field">
+                    <label>Տոկոսադրույք (%):</label>
+                    <input type="number" id="loanRate" value="12">
+                </div>
+                <button id="calcLoanBtn">Հաշվել</button>
+                <p class="calc-result" id="loanResult"></p>
+            </div>
+
+            <!-- Ավանդի հաշվիչ -->
+            <div class="calculator deposit-calculator">
+                <h3>Ավանդի հաշվիչ</h3>
+                <div class="calc-field">
+                    <label>Գումար (AMD):</label>
+                    <input type="number" id="depositAmount" value="500000">
+                </div>
+                <div class="calc-field">
+                    <label>Տևողություն (ամիս):</label>
+                    <input type="number" id="depositMonths" value="12">
+                </div>
+                <div class="calc-field">
+                    <label>Տոկոսադրույք (%):</label>
+                    <input type="number" id="depositRate" value="10">
+                </div>
+                <button id="calcDepositBtn">Հաշվել</button>
+                <p class="calc-result" id="depositResult"></p>
+            </div>
+        </div>
+        </section>
+    </main>
+    <footer class="footer">
+  <div class="footer__container">
+
+    <!-- Լոգո և կարճ նկարագրություն -->
+    <div class="footer__logo">
+      <a href="index.html"><img src="images/logo.png" alt="Vaxor Bank Logo"></a>
+      <p>Vaxor Bank – Ձեր վստահելի ֆինանսական գործընկերը</p>
+    </div>
+
+    <!-- Ծառայությունների հղումներ -->
+    <div class="footer__links">
+      <h4>Ծառայություններ</h4>
+      <ul>
+        <li><a href="services.html">Վարկեր</a></li>
+        <li><a href="services.html">Ավանդներ</a></li>
+        <li><a href="services.html">Քարտեր</a></li>
+        <li><a href="services.html">Օնլայն Բանկինգ</a></li>
+      </ul>
+    </div>
+
+    <!-- Կոնտակտներ -->
+    <div class="footer__contact">
+      <h4 class="footerWhite">Կոնտակտներ</h4>
+      <p class="footerWhite">📍 Հայասատն, Երեւան, Մաշտոցի 10</p>
+      <p class="footerWhite">📞 +374 10 123456</p>
+      <p class="footerWhite">✉ info@vaxorbank.am</p>
+    </div>
+
+  <!-- Կոպիրայթ -->
+  <div class="footer__bottom">
+    <p class="footerWhite">&copy; 2026 Vaxor Bank. Բոլոր իրավունքները պաշտպանված են.</p>
+  </div>
+</footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
